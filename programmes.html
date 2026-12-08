@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>Programmes | Lux Study Agency</title>
+<meta name="description" content="Les 26 bachelors et les 52 masters de l’Université du Luxembourg, classés par domaine d’études, avec les langues d’enseignement.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='44 22 200 200'%3E%3Cpath fill='%230b1320' d='M56 50a18 18 0 0 1 36 0V176H150C176 176 200 162 222 130A6 6 0 0 1 232 136C212 190 180 212 140 212H74A18 18 0 0 1 56 194Z'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="pages.css">
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)}</script><script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Lux Study Agency, accueil"><svg viewBox="44 22 200 200" aria-hidden="true"><path class="mk" d="M56 50a18 18 0 0 1 36 0V176H150C176 176 200 162 222 130A6 6 0 0 1 232 136C212 190 180 212 140 212H74A18 18 0 0 1 56 194Z"/></svg>Lux Study Agency</a>
+    <ul class="nav" id="nav">
+      <li><a href="programmes.html" aria-current="page">Programmes</a></li>
+      <li><a href="index.html#parcours">Le parcours</a></li>
+      <li><a href="index.html#vivre">Vivre au Luxembourg</a></li>
+      <li><a href="index.html#tarifs">Tarifs</a></li>
+      <li><a href="index.html#questions">Questions</a></li>
+    </ul>
+    <a class="btn btn-primary" href="index.html#contact">Prendre rendez-vous</a>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Ouvrir le menu">
+      <svg class="ic b" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg class="ic x" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-head">
+    <div class="wrap" data-reveal>
+      <a class="crumb" href="index.html"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 19-7-7 7-7M19 12H5"/></svg>Retour à l’accueil</a>
+      <h1>Les programmes de l’Université du Luxembourg</h1>
+      <p class="lede" id="pg-lede">Les 26 programmes de Bachelor de l’Université du Luxembourg, classés par grands domaines d’études.</p>
+    </div>
+  </div>
+
+  <div class="pg-bar">
+    <div class="wrap">
+      <div class="pg-seg" role="group" aria-label="Niveau d’études">
+        <button type="button" data-n="bachelors" aria-pressed="true">Bachelors <span class="num">26</span></button>
+        <button type="button" data-n="masters" aria-pressed="false">Masters <span class="num">52</span></button>
+      </div>
+      <div class="pg-search">
+        <label class="vh" for="pg-q">Rechercher un programme</label>
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="pg-q" type="search" placeholder="Rechercher : médecine, informatique, droit…" autocomplete="off" spellcheck="false">
+      </div>
+      <div class="pg-end">
+        <label class="vh" for="pg-lang">Langue d’enseignement</label>
+        <select id="pg-lang">
+          <option value="all">Toutes les langues</option>
+          <option value="FR">Français</option>
+          <option value="EN">Anglais</option>
+          <option value="DE">Allemand</option>
+          <option value="LU">Luxembourgeois</option>
+        </select>
+        <p class="pg-count num" id="pg-count" aria-live="polite">26 programmes</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="pg-results" id="pg-results"></div>
+    <div class="pg-empty" id="pg-empty" hidden>
+      <p>Aucun programme ne correspond à votre recherche.</p>
+      <button class="btn btn-line" type="button" id="pg-reset">Effacer les filtres</button>
+    </div>
+    <p class="pg-note">Liste basée sur les brochures officielles 2026-2027 de l’Université du Luxembourg. Les intitulés, langues, critères et dates peuvent évoluer : la page officielle de chaque programme reste la référence avant toute candidature. <a href="https://www.uni.lu/fr/etudes/vue-d-ensemble-des-programmes-d-etudes/" target="_blank" rel="noopener">Consulter l’Université du Luxembourg<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg><span class="vh"> (nouvel onglet)</span></a></p>
+  </div>
+
+  <section class="alt pg-cta">
+    <div class="wrap">
+      <div>
+        <h2 id="pg-cta-t">Un bachelor vous intéresse&nbsp;?</h2>
+        <p>Nous vérifions avec vous les conditions d’admission correspondant à votre diplôme.</p>
+      </div>
+      <a class="btn btn-primary" href="index.html#contact">Prendre rendez-vous</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html" aria-label="Lux Study Agency, accueil"><svg viewBox="44 22 200 200" aria-hidden="true"><path class="mk" d="M56 50a18 18 0 0 1 36 0V176H150C176 176 200 162 222 130A6 6 0 0 1 232 136C212 190 180 212 140 212H74A18 18 0 0 1 56 194Z"/></svg>Lux Study Agency</a>
+        <p>De la Côte d’Ivoire au Luxembourg, construisons votre avenir.</p>
+      </div>
+      <div>
+        <h4>L’agence</h4>
+        <ul>
+          <li><a href="index.html#parcours">Le parcours</a></li>
+          <li><a href="index.html#tarifs">Tarifs</a></li>
+          <li><a href="index.html#questions">Questions fréquentes</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Programmes</h4>
+        <ul>
+          <li><a href="programmes.html#bachelors">Bachelors</a></li>
+          <li><a href="programmes.html#masters">Masters</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Informations légales</h4>
+        <ul>
+          <li><a href="legal.html#mentions">Mentions légales</a></li>
+          <li><a href="legal.html#conditions">Conditions générales</a></li>
+          <li><a href="legal.html#confidentialite">Confidentialité</a></li>
+          <li><a href="legal.html#accessibilite">Accessibilité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 Lux Study Agency, un produit de SCGTECH. Tous droits réservés.</div>
+  </div>
+</footer>
+
+<script src="programmes-data.js"></script>
+<script src="site.js"></script>
+<script>
+(function(){
+  var D=window.PROGRAMMES;
+  var T={
+    bachelors:{lede:'Les 26 programmes de Bachelor de l’Université du Luxembourg, classés par grands domaines d’études.',cta:'Un bachelor vous intéresse ?'},
+    masters:{lede:'Les 52 programmes de Master de l’Université du Luxembourg, classés par grands domaines d’études.',cta:'Un master vous intéresse ?'}
+  };
+  var $=function(id){return document.getElementById(id)};
+  var res=$('pg-results'),empty=$('pg-empty'),count=$('pg-count'),q=$('pg-q'),lang=$('pg-lang'),bar=document.querySelector('.pg-bar');
+  var segs=document.querySelectorAll('.pg-seg button');
+  if(!D||!res)return;
+  var lvl='bachelors',G=[];
+
+  function norm(s){return (s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[’']/g,' ')}
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+  function plural(k){return k+' programme'+(k>1?'s':'')}
+
+  function build(){
+    res.textContent='';G=[];
+    (D[lvl]||[]).forEach(function(g){
+      var sec=el('section','pg-group'),h=el('h2'),n=el('span','pg-n num');
+      h.appendChild(document.createTextNode(g[0]+' '));h.appendChild(n);sec.appendChild(h);
+      var ul=el('ul','pg-list'),items=[];
+      g[1].forEach(function(p){
+        var li=el('li'),w=el('div');
+        w.appendChild(el('b',null,p[0]));
+        if(p[1])w.appendChild(el('small',null,p[1]));
+        li.appendChild(w);
+        var l=el('span','pg-lang num',p[2]);l.setAttribute('title','Langues d’enseignement');li.appendChild(l);
+        ul.appendChild(li);
+        items.push({li:li,langs:p[2].match(/FR|EN|DE|LU/g)||[],text:norm(p[0]+' '+p[1]+' '+g[0])});
+      });
+      sec.appendChild(ul);res.appendChild(sec);G.push({sec:sec,n:n,items:items});
+    });
+    $('pg-lede').textContent=T[lvl].lede;
+    $('pg-cta-t').textContent=T[lvl].cta;
+    for(var i=0;i<segs.length;i++)segs[i].setAttribute('aria-pressed',segs[i].getAttribute('data-n')===lvl?'true':'false');
+    apply();
+  }
+
+  function apply(){
+    var lg=lang?lang.value:'all',words=norm(q?q.value:'').split(/\s+/).filter(Boolean),tot=0;
+    G.forEach(function(g){
+      var k=0;
+      g.items.forEach(function(it){
+        var ok=(lg==='all'||it.langs.indexOf(lg)>-1)&&words.every(function(w){return it.text.indexOf(w)>-1});
+        it.li.hidden=!ok;if(ok)k++;
+      });
+      g.sec.hidden=k===0;g.n.textContent=plural(k);tot+=k;
+    });
+    count.textContent=plural(tot);
+    if(empty)empty.hidden=tot>0;
+  }
+
+  /* Si la barre est collée, on ramène le haut des résultats sous la barre */
+  function toTop(){
+    if(!bar)return;
+    var b=bar.getBoundingClientRect().bottom,t=res.getBoundingClientRect().top;
+    if(t<b-1)window.scrollTo(0,window.scrollY+t-b-8);
+  }
+
+  function setLevel(n,push){
+    lvl=n==='masters'?'masters':'bachelors';
+    if(push&&history.replaceState)history.replaceState(null,'','#'+lvl);
+    build();
+  }
+  for(var i=0;i<segs.length;i++)segs[i].addEventListener('click',function(){setLevel(this.getAttribute('data-n'),true);toTop()});
+  if(lang)lang.addEventListener('change',function(){apply();toTop()});
+  if(q)q.addEventListener('input',function(){apply();toTop()});
+  var reset=$('pg-reset');
+  if(reset)reset.addEventListener('click',function(){if(q)q.value='';if(lang)lang.value='all';apply();if(q)q.focus()});
+  window.addEventListener('hashchange',function(){
+    setLevel(location.hash.slice(1),false);
+    var ph=document.querySelector('.page-head');
+    if(ph)window.scrollTo(0,ph.offsetTop+ph.offsetHeight-68);
+  });
+  setLevel(location.hash.slice(1),false);
+})();
+</script>
+</body>
+</html>
